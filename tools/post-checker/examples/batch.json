@@ -1,0 +1,25 @@
+[
+  {
+    "id": "original",
+    "text": "The feed weights a predicted reply and a predicted quote far above a like. Lead with the post you want strangers to finish.",
+    "post_type": "original",
+    "author_followers": 12000,
+    "is_mutual_follow": true
+  },
+  {
+    "id": "reply-desk",
+    "text": "This detail belongs under the original, not in a second For You candidate.",
+    "post_type": "reply",
+    "author_followers": 12000,
+    "conversation_id": "thread-1",
+    "recent_post_count_in_window": 1
+  },
+  {
+    "id": "clip",
+    "text": "The opening second has to earn the rest of the watch.",
+    "post_type": "original",
+    "author_followers": 12000,
+    "video_seconds": 19.648,
+    "media_id": "cinema-clip"
+  }
+]
